@@ -48,6 +48,8 @@ jobs:
         working-directory: ./Frontend
     steps:
       - uses: actions/checkout@v4
+        with:
+            clean: false
 
       - name: Use Node.js
         uses: actions/setup-node@v4
