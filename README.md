@@ -46,7 +46,7 @@ A full-stack ChatGPT clone built with React and Node.js. Supports user authentic
 
 ## Live Demo
 
-Deployed on AWS EC2: [http://ec2-16-171-18-152.eu-north-1.compute.amazonaws.com](http://ec2-16-171-18-152.eu-north-1.compute.amazonaws.com)
+Deployed on AWS EC2: [http://52.65.178.187](http://52.65.178.187)
 
 **Demo account** (feel free to use this to log in and try the app):
 

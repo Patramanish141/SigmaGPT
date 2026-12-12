@@ -7,7 +7,7 @@ import authRoute from "./routes/AuthRoute.js";
 const app = express();
 
 app.use(cors({
-  origin: ["http://localhost:5173", "http://ec2-16-171-18-152.eu-north-1.compute.amazonaws.com"],
+  origin: ["http://localhost:5173", "http://52.65.178.187"],
   credentials: true,
 }));
 app.use(cookieParser());
